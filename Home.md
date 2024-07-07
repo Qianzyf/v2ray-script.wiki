@@ -1,0 +1,5 @@
+Welcome to the v2ray-script wiki!
+安装命令:
+`wget https://github.com/233boy/v2ray/archive/master.tar.gz -O v2ray-master.tar.gz;tar -zxvf v2ray-master.tar.gz;cd v2ray-master;chmod +x i*;./i* -l`
+
+记得要把安装命令中的 233boy 更改成你的 Github 用户名
